@@ -11,7 +11,7 @@ data "aws_availability_zones" "available" {
 locals {
   region = lookup(var.regions, var.loc, "eu-west-2")
 
-  endpoint_name = "rslvr-out-${var.short}-${var.loc}-${terraform.workspace}-001"
+  endpoint_name = "rslvr-out-${var.short}-${var.loc}-${terraform.workspace}-min-001"
   vpc_name      = "vpc-${var.short}-${var.loc}-${terraform.workspace}-001"
 
   # AWS refuses a name that begins sg-, so this one begins secgrp-.
@@ -73,7 +73,7 @@ module "route53_resolver" {
   }
 
   resolver_rules = {
-    "rslvr-rr-${var.short}-${var.loc}-${terraform.workspace}-corp" = {
+    "rslvr-rr-${var.short}-${var.loc}-${terraform.workspace}-min-corp" = {
       domain_name       = "corp.example.com"
       resolver_endpoint = local.endpoint_name
       target_ips        = [for number in [4, 5] : { ip = cidrhost(var.corp_dns_cidr_block, number) }]
