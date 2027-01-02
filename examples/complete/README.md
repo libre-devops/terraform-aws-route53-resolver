@@ -39,8 +39,8 @@ own that way is a VPN connection, such as the one in
 [terraform-aws-vpn-connection](https://github.com/libre-devops/terraform-aws-vpn-connection). The two
 endpoints count towards the [quota of 4 in a Region](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/DNSLimitations.html).
 
-The plan warns that the VPC has no flow log, which a test VPC can do without, and says that the check on two
-subnets is known after apply, because the subnets are made in the same run.
+The plan says that the check on two subnets is known after apply, because the subnets are made in the same
+run.
 
 [![Terraform Registry](https://img.shields.io/badge/registry-libre--devops-7B42BC?logo=terraform&logoColor=white)](https://registry.terraform.io/namespaces/libre-devops)
 

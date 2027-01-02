@@ -27,8 +27,8 @@ destroys it.
 There is no way to the other network here, so `corp.example.com` gets no answer. In a stack of your own that
 way is a VPN connection, a transit gateway or VPC peering.
 
-The plan warns that the VPC has no flow log, which a test VPC can do without, and says that the check on two
-subnets is known after apply, because the subnets are made in the same run.
+The plan says that the check on two subnets is known after apply, because the subnets are made in the same
+run.
 
 [![Terraform Registry](https://img.shields.io/badge/registry-libre--devops-7B42BC?logo=terraform&logoColor=white)](https://registry.terraform.io/namespaces/libre-devops)
 
